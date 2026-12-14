@@ -4,6 +4,8 @@ A lightweight collaborative document editor. Create and edit rich-text documents
 
 Built with Next.js (App Router), TipTap, and Postgres.
 
+**Live app:** https://collab-docs-phi.vercel.app (use the demo accounts below, no sign-up needed)
+
 ## What works
 
 - **Create, rename, edit, save, reopen** documents. Changes autosave about 0.7 seconds after you stop typing.
@@ -55,7 +57,7 @@ npm start
 
 ## Deployment
 
-Deployed on Vercel with a Neon Postgres database. To deploy your own copy: import the repo in Vercel, add `DATABASE_URL` as an environment variable, and deploy.
+Deployed on Vercel at https://collab-docs-phi.vercel.app with a Neon Postgres database. To deploy your own copy: import the repo in Vercel, add `DATABASE_URL` as an environment variable, and deploy.
 
 ## Scope decisions
 
